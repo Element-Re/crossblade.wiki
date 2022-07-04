@@ -1,4 +1,3 @@
-# Terminology
 For clarity's sake, it's best to define some terms.
 
 ## Core Foundry Terms
