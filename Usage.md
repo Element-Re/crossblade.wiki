@@ -1,4 +1,4 @@
-https://user-images.githubusercontent.com/86752832/177098131-e79c132b-255e-4b65-ab63-93595df7b6b2.mp4
+[Basic Usage Example](https://user-images.githubusercontent.com/86752832/177098131-e79c132b-255e-4b65-ab63-93595df7b6b2.mp4)
 
 The following is a detailed example of a simple use case: The GM has two audio files that represent the same song in two different tonal variations.
 * *Gathering Clouds (Precipitation)*
