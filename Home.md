@@ -49,6 +49,6 @@ Crossblade uses the fade duration on the playlist or playlist sound when fading 
 *The custom event control in the playlists sidebar, with the custom event set to "Dynamic"*
 
 ## Additional Features
-Crossblade adds a right-click context menu option to playlists to automatically preload all playlist sounds and Crossblade sound layers for that playlist for all connected clients, rather than having to preload each playlist sound one-by-one. Depending on the number of playlist sounds and layers and the clients' connections this could take quite a while.
+Crossblade adds a right-click context menu option to playlists to automatically preload all playlist sounds and Crossblade sound layers for all connected clients, rather than having to preload each playlist sound one-by-one. Depending on the number of playlist sounds and layers and the clients' connections this could take quite a while, so it's only really recommended for use for small playlists. When songs in playlists are not set to repeat, the next song in the playlist should preload automatically a bit before it is ready to play.
 
 ![image](https://user-images.githubusercontent.com/86752832/177440160-875b41aa-0844-457d-a6ac-0c1d7b913f69.png)
