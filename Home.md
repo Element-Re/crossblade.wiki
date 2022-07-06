@@ -50,3 +50,5 @@ Crossblade uses the fade duration on the playlist or playlist sound when fading 
 
 ## Additional Features
 Crossblade adds a right-click context menu option to playlists to automatically preload all playlist sounds and Crossblade sound layers for that playlist for all connected clients, rather than having to preload each playlist sound one-by-one. Depending on the number of playlist sounds and layers and the clients' connections this could take quite a while.
+
+![image](https://user-images.githubusercontent.com/86752832/177440160-875b41aa-0844-457d-a6ac-0c1d7b913f69.png)
