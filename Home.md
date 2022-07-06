@@ -27,3 +27,26 @@ Crossblade is not limited to playlist sounds with only two layers. A playlist so
 [Complex Layers Example](https://user-images.githubusercontent.com/86752832/177099788-4f7029d2-7f66-42c2-a2d8-f7c0c74e9d35.png)
 
 You can include a Crossblade sound layer that references the same file as the playlist sound's main audio source. This will allow you to configure it to play during specific events as well as when there is no other applicable event.
+
+### Fading Layers
+When a Crossblade event occurs, Crossblade will attempt to fade the layers of any playing Crossblade-configured sounds based on the following rules:
+* For any layers that are configured for the current event, they will fade in if they are not currently playing.
+    * If no layers are configured for the current event, Crossblade will check if any layers are configured for the Default event, and fade those in instead.
+        * If no layers are configured for the Default event, fade in the base sound's audio source instead.
+* For any layers that are **NOT** configured for the current event, they will fade out if they are currently playing.
+
+Crossblade uses the fade duration on the playlist or playlist sound when fading sound layers in and out. If your layer transitions are too abrupt, try setting a fade duration. Around 1000ms seems to work pretty well for most cases. 
+
+### Event Types
+* **Default:** This event will trigger if no other, better event applies.
+* **Combatant:** These will only trigger during combat, based on the disposition of the current combatant.
+* **Game Paused:** This event will trigger when the game is paused. A setting controls whether or not this event can trigger during combat. In addition to the Module Settings tab of the Configure Game Settings dialog, there is a button to toggle this setting on and off and in the Ambient Sound Controls menu on the left side of the game window.
+* **Custom:** A new event type as of 1.1.0, a custom event will supersede all other events if it applies, and persist until removed. Custom events can be triggered via a macro or set directly from the playlists sidebar.
+    * Check the Crossblade macro compendium for some examples of how to trigger a custom event via a macro.
+
+![image](https://user-images.githubusercontent.com/86752832/177439893-eb01bf63-961b-4b28-b658-4c310300e525.png)
+
+*The custom event control in the playlists sidebar, with the custom event set to "Dynamic"*
+
+## Additional Features
+Crossblade adds a right-click context menu option to playlists to automatically preload all playlist sounds and Crossblade sound layers for that playlist for all connected clients, rather than having to preload each playlist sound one-by-one. Depending on the number of playlist sounds and layers and the clients' connections this could take quite a while.
