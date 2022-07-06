@@ -53,4 +53,4 @@ Crossblade adds a right-click context menu option to playlists to automatically 
 
 ![image](https://user-images.githubusercontent.com/86752832/177440160-875b41aa-0844-457d-a6ac-0c1d7b913f69.png)
 
-When songs in playlists are not set to repeat, the next song in the playlist should preload automatically a bit before it is ready to play.
+When sounds in playlists are not set to repeat, the next sound in the playlist, including all sound layers, should preload automatically a bit before it is ready to play.
